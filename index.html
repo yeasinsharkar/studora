@@ -24,7 +24,7 @@
     <p class="sub">One intelligent universe for student life — digital ID card, AI tutor, research, assignments,
     documents, coding, collaboration, career and cloud. Free-first, local-AI friendly, Bengali + English.</p>
     <div class="hero-btns">
-      <a class="btn primary" href="#modules">Explore Modules</a>
+      <a class="btn primary" href="#modules">▶ Explore Modules — Click Any Card</a>
       <a class="btn ghost" href="https://yeasinsharkar.github.io/yeasin-arafat-portfolio/" target="_blank" rel="noopener">Creator Portfolio ↗</a>
     </div>
     <div class="stats">
@@ -67,6 +67,7 @@
   <section id="modules">
     <p class="kicker">// EVERYTHING A STUDENT NEEDS</p>
     <h2>One ecosystem, <span class="aqua">sixteen modules.</span></h2>
+    <p class="muted">👉 Click any module card to see what it does inside the app.</p>
     <div class="filters" id="filters"></div>
     <div class="grid" id="moduleGrid"></div>
   </section>
@@ -116,6 +117,26 @@
     </div>
   </section>
 </main>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="icon" id="modalIcon"></div>
+    <h3 id="modalTitle"></h3>
+    <p id="modalBody"></p>
+    <ul class="ticks" id="modalFeatures"></ul>
+    <div class="app-note">
+      <b>▶ How to use it:</b> this page is the public showcase. The full STUDORA app
+      (accounts, ID card, all modules) runs inside Muse as the <b>STUDORA Space</b> —
+      open Muse, go to your Spaces/Library and open <b>STUDORA</b>, then register and start.
+      Public web hosting for everyone is on the roadmap.
+    </div>
+    <div class="hero-btns">
+      <a class="btn primary" href="https://github.com/yeasinsharkar/studora" target="_blank" rel="noopener">View on GitHub</a>
+      <button class="btn ghost" id="modalOk">Close</button>
+    </div>
+  </div>
+</div>
 
 <footer>
   <p><b>STUDORA</b> — Your World. Your Learning. Your Future. · © 2026 Yeasin Arafat · MIT License (showcase &amp; docs)</p>
