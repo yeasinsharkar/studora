@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e27"/><stop offset=".6" stop-color="#111736"/><stop offset="1" stop-color="#0d2b33"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dffcb"/><stop offset=".55" stop-color="#2ee6c8"/><stop offset="1" stop-color="#9d7bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="300" fill="#2ee6c8" opacity=".16"/>
+  <circle cx="60" cy="610" r="240" fill="#ff6b5e" opacity=".13"/>
+  <rect x="72" y="80" width="96" height="96" rx="26" fill="url(#logo)"/>
+  <text x="120" y="150" font-family="Arial, sans-serif" font-size="58" font-weight="900" fill="#06231d" text-anchor="middle">S</text>
+  <text x="72" y="300" font-family="Arial, sans-serif" font-size="104" font-weight="900" letter-spacing="6" fill="#ffffff">STUDORA</text>
+  <text x="76" y="362" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#2ee6c8">Your World. Your Learning. Your Future.</text>
+  <text x="76" y="422" font-family="Arial, sans-serif" font-size="26" fill="#a7add6">The all-in-one student ecosystem — ID card · AI tutor · research ·</text>
+  <text x="76" y="460" font-family="Arial, sans-serif" font-size="26" fill="#a7add6">63 CSE subjects · office · collaboration · career · cloud</text>
+  <text x="76" y="540" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ff6b5e">By Yeasin Arafat · Jamalpur, Bangladesh</text>
+</svg>
